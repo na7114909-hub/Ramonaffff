@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding: 0;
+}
+header{
+    background-color: #d83434;
+    display: flex;
+    padding:2%;
+    align-items: center;
+    justify-content: space-around;
+}
+nav li {
+    list-style: none;
+}
+a{
+     text-decoration: none;
+}
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+nav{
+    width: 80%;
+}
+main{
+    background-color: #ffe9ac ;
+    font-size: 20px;
+    font-weight: 900;
+    padding:2%;
+}
+img{
+    width: 400px;
+    height: 400px;
+}
+footer{
+    text-align: center;
+    background-color: #222242 ;
+    color:#9b5dc7;
+}
+h2{
+    text-align: center;
+    margin: 2% 0;
+    color: #d83434 ;
+}
+p{
+    color: #d83434 ;
+}
+article{
+    text-align: center;
+    margin: 2% 0;
+}
+
+input{
+            display:none;
+         }
+        .theme-switch{
+            background-image:url(images/moon.png);
+            background-size: contain;
+            width: 50px; height: 50px;
+        }
+        input:checked~header{
+            background-color:#e9c46a;
+        }
+        input:checked~ header label {
+        background-image: url("images/sun.png");
+        }
+        input:checked~main{
+            background-color: #0f0f1a ;
+        }
+        input:checked~p{
+        color: #e9c46a;
+        }
+    
+.burger{
+    display: none;
+    width: 30px;
+    height: 22px;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.burger span{
+    height: 2px;
+    background-color: #d83434;
+}
+@media (max-width:548px){
+    .burger.active span:nth-child(1){
+transform: translateY(8px) rotate(45deg);
+}
+.burger.active span:nth-child(2){
+display: none;
+}
+.burger.active span:nth-child(3){
+transform: translateY(8px) rotate(-45deg);
+}
+.menu{
+display: none;
+}
+}
